@@ -1,0 +1,8 @@
+{
+  "name": "retro_car_database",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@electric-sql/pglite": "^0.1.0"
+  }
+}
